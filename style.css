@@ -1,0 +1,106 @@
+
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('IMG-20230417-WA0043.jpg') no-repeat center center/cover;
+    }
+
+    .overlay {
+      width: 100%;
+      min-height: 100vh;
+      background: rgba(0, 0, 0, 0.45);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 40px 60px;
+    }
+
+    .logo {
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .login-card {
+      width: 320px;
+      background: rgba(20, 20, 35, 0.9);
+      border: 2px solid orange;
+      border-radius: 10px;
+      padding: 30px;
+      margin-top: 70px;
+      color: white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .login-card h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .options a {
+      color: lightgray;
+      text-decoration: none;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      background: orange;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-bottom: 15px;
+    }
+
+    .google-btn {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: white;
+    }
+
+    .login-btn:hover,
+    .google-btn:hover {
+      opacity: 0.9;
+    }
+  </style>
